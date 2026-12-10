@@ -1,3 +1,10 @@
+## [0.2.9] - 2026-12-10
+
+### Dependencies
+- Keep PHPUnit compatibility current through version 13.
+- Require Laravel Pint 1.30 or newer while retaining PHP 8.2 compatibility.
+- Resolve current compatible development dependencies in CI.
+
 ## v0.2.8 - 2026-11-22
 
 - Add `barryvdh/laravel-ide-helper` as a development dependency, selecting a compatible release for the supported Laravel versions.
